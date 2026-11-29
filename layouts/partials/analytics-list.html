@@ -1,0 +1,20 @@
+<section class="stat-block">
+  <h2>{{ .title }}</h2>
+  {{ if .rows }}
+  <ul>
+    {{ range .rows }}
+    <li>
+      {{ if eq $.kind "page" }}
+      <a href="{{ .path | relURL }}">{{ .title }}</a>
+      <span>{{ .count }}</span>
+      {{ else }}
+      <span>{{ .name }}</span>
+      <span>{{ .count }}</span>
+      {{ end }}
+    </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="stat-empty">No data</p>
+  {{ end }}
+</section>
