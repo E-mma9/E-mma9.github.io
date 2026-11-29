@@ -5,7 +5,16 @@
     {{ range .rows }}
     <li>
       {{ if eq $.kind "page" }}
-      <a href="{{ .path | relURL }}">{{ .title }}</a>
+      {{ $href := .path }}
+      {{ if and $href (not (hasPrefix $href "/")) }}{{ $href = printf "/%s" $href }}{{ end }}
+      {{ $canon := $href }}
+      {{ if and $canon (ne $canon "/") (not (strings.HasSuffix $canon "/")) }}{{ $canon = printf "%s/" $canon }}{{ end }}
+      {{ $page := index (where site.Pages "RelPermalink" $canon) 0 }}
+      {{ if $page }}
+      <a href="{{ $page.RelPermalink }}">{{ .title }}</a>
+      {{ else }}
+      <span>{{ .title }}</span>
+      {{ end }}
       <span>{{ .count }}</span>
       {{ else }}
       <span>{{ .name }}</span>

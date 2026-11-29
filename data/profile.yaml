@@ -15,8 +15,6 @@ stats:
     label: "production experience"
   - value: "200+"
     label: "organisations on my AI agent"
-  - value: "7 weeks"
-    label: "from idea to production"
 skills:
   - group: "Platform"
     items:
