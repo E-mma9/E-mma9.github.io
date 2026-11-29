@@ -1,0 +1,42 @@
+{{ $r := . }}
+{{ if not $r }}
+<p class="analytics-empty">Analytics coming soon.</p>
+{{ else }}
+<div class="metric-row">
+  <div class="metric">
+    <span class="metric-value">{{ $r.total }}</span>
+    <span class="metric-label">Visitors</span>
+  </div>
+  <div class="metric">
+    <span class="metric-value">{{ $r.daily_average }}</span>
+    <span class="metric-label">Daily average</span>
+  </div>
+  <div class="metric">
+    <span class="metric-value">{{ with $r.busiest }}{{ .visitors }}{{ else }}—{{ end }}</span>
+    <span class="metric-label">{{ with $r.busiest }}Busiest {{ time.Format "02 Jan" (time.AsTime (printf "%sT00:00:00Z" .day)) }}{{ else }}Busiest day{{ end }}</span>
+  </div>
+</div>
+{{ $max := 0 }}
+{{ range $r.days }}{{ if gt .visitors $max }}{{ $max = .visitors }}{{ end }}{{ end }}
+{{ $count := len $r.days }}
+{{ if gt $count 0 }}
+<svg class="bars" viewBox="0 0 {{ $count }} 48" preserveAspectRatio="none" role="img" aria-label="Visitors per day">
+  {{ range $i, $d := $r.days }}
+  {{ $h := 0 }}
+  {{ if gt $max 0 }}{{ $h = div (mul $d.visitors 46) $max }}{{ end }}
+  <rect x="{{ $i }}" y="{{ sub 47 $h }}" width="0.72" height="{{ $h }}" rx="0.15">
+    <title>{{ $d.day }}: {{ $d.visitors }}</title>
+  </rect>
+  {{ end }}
+</svg>
+<p class="bars-caption"><span>{{ (index $r.days 0).day }}</span><span>{{ (index $r.days (sub $count 1)).day }}</span></p>
+{{ end }}
+<div class="stat-grid">
+  {{ partial "analytics-list.html" (dict "title" "Most read" "rows" $r.pages "kind" "page") }}
+  {{ partial "analytics-list.html" (dict "title" "Countries" "rows" $r.countries "kind" "count") }}
+  {{ partial "analytics-list.html" (dict "title" "Referrers" "rows" $r.referrers "kind" "count") }}
+  {{ partial "analytics-list.html" (dict "title" "Browsers" "rows" $r.browsers "kind" "count") }}
+  {{ partial "analytics-list.html" (dict "title" "Systems" "rows" $r.systems "kind" "count") }}
+  {{ partial "analytics-list.html" (dict "title" "Screen sizes" "rows" $r.sizes "kind" "count") }}
+</div>
+{{ end }}

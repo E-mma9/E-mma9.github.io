@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ $a := site.Data.analytics }}
+<article class="analytics">
+  <h1 class="article-title">Analytics</h1>
+  {{ if and $a $a.generated_at $a.ranges }}
+  <input class="range-input" id="range-30" type="radio" name="analytics-range" checked>
+  <input class="range-input" id="range-12" type="radio" name="analytics-range">
+  <div class="range-switch" role="radiogroup" aria-label="Time range">
+    <label for="range-30">30 days</label>
+    <label for="range-12">12 months</label>
+  </div>
+  <div class="range-panel range-panel-30">
+    {{ partial "analytics-range.html" (index $a.ranges "30d") }}
+  </div>
+  <div class="range-panel range-panel-12">
+    {{ partial "analytics-range.html" (index $a.ranges "12m") }}
+  </div>
+  <p class="analytics-note">Updated {{ time.Format "02 Jan 2006, 15:04 UTC" (time.AsTime $a.generated_at) }}</p>
+  {{ else }}
+  <p class="analytics-empty">Analytics coming soon.</p>
+  {{ end }}
+  <p class="analytics-note">Powered by GoatCounter. No cookies, no personal data.</p>
+</article>
+{{ end }}
