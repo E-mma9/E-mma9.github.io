@@ -22,6 +22,7 @@
   {{ $pages = .Pages.ByParam "series_order" }}
 {{ end }}
 {{ if eq .Kind "term" }}{{ with .Content }}<div class="article-lede">{{ . }}</div>{{ end }}{{ end }}
+{{ if $pages }}
 <div class="lined page-list">
   {{ range $pages }}
   <a class="line-item" href="{{ .RelPermalink }}">
@@ -30,5 +31,8 @@
   </a>
   {{ end }}
 </div>
+{{ else }}
+<p class="empty-state">Nothing here yet.</p>
+{{ end }}
 {{ end }}
 {{ end }}
