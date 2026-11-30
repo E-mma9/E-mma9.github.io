@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-11-29T21:26:35Z",
+  "generated_at": "2026-11-30T07:45:57Z",
   "ranges": {
     "30d": {
-      "start": "2026-10-31",
-      "end": "2026-11-29",
-      "total": 66,
-      "daily_average": 2.2,
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "total": 75,
+      "daily_average": 2.5,
       "busiest": {
-        "day": "2026-11-23",
-        "visitors": 9
+        "day": "2026-11-29",
+        "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-10-31",
-          "visitors": 0
-        },
         {
           "day": "2026-11-01",
           "visitors": 0
@@ -129,24 +125,28 @@
         },
         {
           "day": "2026-11-29",
-          "visitors": 3
+          "visitors": 12
+        },
+        {
+          "day": "2026-11-30",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
-          "title": "Emmanuel Tekle \u2014 Cybersecurity & Cloud Infrastructure",
-          "count": 30
+          "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
+          "count": 33
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 8
+          "count": 10
         },
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 7
+          "count": 9
         },
         {
           "path": "/projects/mini-payments-api",
@@ -177,14 +177,14 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 64
-        },
-        {
-          "name": "Italy",
-          "count": 1
+          "count": 72
         },
         {
           "name": "United States",
+          "count": 2
+        },
+        {
+          "name": "Italy",
           "count": 1
         }
       ],
@@ -201,21 +201,21 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 28
+          "count": 32
         },
         {
           "name": "Safari",
-          "count": 27
+          "count": 31
         },
         {
           "name": "Chrome",
-          "count": 11
+          "count": 12
         }
       ],
       "systems": [
         {
           "name": "macOS",
-          "count": 30
+          "count": 38
         },
         {
           "name": "iOS",
@@ -226,39 +226,43 @@
           "count": 6
         },
         {
-          "name": "Windows",
+          "name": "Linux",
           "count": 2
         },
         {
-          "name": "Linux",
-          "count": 1
+          "name": "Windows",
+          "count": 2
         }
       ],
       "sizes": [
         {
           "name": "Desktop",
-          "count": 33
+          "count": 37
         },
         {
           "name": "Phone",
           "count": 33
+        },
+        {
+          "name": "Large desktop",
+          "count": 4
+        },
+        {
+          "name": "Tablet",
+          "count": 1
         }
       ]
     },
     "12m": {
-      "start": "2025-11-30",
-      "end": "2026-11-29",
-      "total": 208,
+      "start": "2025-12-01",
+      "end": "2026-11-30",
+      "total": 217,
       "daily_average": 0.6,
       "busiest": {
         "day": "2026-08-24",
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-11-30",
-          "visitors": 0
-        },
         {
           "day": "2025-12-01",
           "visitors": 0
@@ -1713,24 +1717,28 @@
         },
         {
           "day": "2026-11-29",
-          "visitors": 3
+          "visitors": 12
+        },
+        {
+          "day": "2026-11-30",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
-          "title": "Emmanuel Tekle \u2014 Cybersecurity & Cloud Infrastructure",
-          "count": 100
+          "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
+          "count": 103
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 25
+          "count": 27
         },
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 22
+          "count": 24
         },
         {
           "path": "/about",
@@ -1761,11 +1769,11 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 172
+          "count": 180
         },
         {
           "name": "United States",
-          "count": 21
+          "count": 22
         },
         {
           "name": "Canada",
@@ -1813,25 +1821,25 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 99
+          "count": 103
         },
         {
           "name": "Safari",
-          "count": 59
+          "count": 63
         },
         {
           "name": "Chrome",
-          "count": 48
+          "count": 49
         }
       ],
       "systems": [
         {
-          "name": "Windows",
-          "count": 68
+          "name": "macOS",
+          "count": 74
         },
         {
-          "name": "macOS",
-          "count": 66
+          "name": "Windows",
+          "count": 68
         },
         {
           "name": "iOS",
@@ -1839,7 +1847,7 @@
         },
         {
           "name": "Linux",
-          "count": 11
+          "count": 12
         },
         {
           "name": "Android",
@@ -1849,7 +1857,7 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 128
+          "count": 132
         },
         {
           "name": "Phone",
@@ -1857,11 +1865,11 @@
         },
         {
           "name": "Tablet",
-          "count": 13
+          "count": 14
         },
         {
           "name": "Large desktop",
-          "count": 8
+          "count": 12
         }
       ]
     }
