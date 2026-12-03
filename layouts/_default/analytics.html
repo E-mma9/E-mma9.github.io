@@ -3,11 +3,21 @@
 <article class="analytics">
   <h1 class="article-title">Analytics</h1>
   {{ if and $a $a.generated_at $a.ranges }}
+  {{ $week := index $a.ranges "7d" }}
+  <input class="range-input" id="range-7" type="radio" name="analytics-range">
   <input class="range-input" id="range-30" type="radio" name="analytics-range" checked>
   <input class="range-input" id="range-12" type="radio" name="analytics-range">
   <div class="range-switch" role="radiogroup" aria-label="Time range">
+    <label for="range-7">7 days</label>
     <label for="range-30">30 days</label>
     <label for="range-12">12 months</label>
+  </div>
+  <div class="range-panel range-panel-7">
+    {{ if $week }}
+    {{ partial "analytics-range.html" $week }}
+    {{ else }}
+    <p class="analytics-empty">Waiting for next sync.</p>
+    {{ end }}
   </div>
   <div class="range-panel range-panel-30">
     {{ partial "analytics-range.html" (index $a.ranges "30d") }}
