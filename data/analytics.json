@@ -1,6 +1,143 @@
 {
-  "generated_at": "2026-12-03T17:53:46Z",
+  "generated_at": "2026-12-03T18:09:36Z",
   "ranges": {
+    "7d": {
+      "start": "2026-11-27",
+      "end": "2026-12-03",
+      "total": 19,
+      "daily_average": 2.7,
+      "busiest": {
+        "day": "2026-11-29",
+        "visitors": 12
+      },
+      "days": [
+        {
+          "day": "2026-11-27",
+          "visitors": 1
+        },
+        {
+          "day": "2026-11-28",
+          "visitors": 0
+        },
+        {
+          "day": "2026-11-29",
+          "visitors": 12
+        },
+        {
+          "day": "2026-11-30",
+          "visitors": 5
+        },
+        {
+          "day": "2026-12-01",
+          "visitors": 1
+        },
+        {
+          "day": "2026-12-02",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-03",
+          "visitors": 0
+        }
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
+          "count": 7
+        },
+        {
+          "path": "/posts",
+          "title": "Blog \u00b7 Emmanuel Tekle",
+          "count": 4
+        },
+        {
+          "path": "/projects",
+          "title": "Projects \u00b7 Emmanuel Tekle",
+          "count": 4
+        },
+        {
+          "path": "/analytics",
+          "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 3
+        },
+        {
+          "path": "/projects/monitoring-homelab",
+          "title": "Monitoring Homelab \u00b7 Emmanuel Tekle",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "name": "Netherlands",
+          "count": 17
+        },
+        {
+          "name": "Canada",
+          "count": 1
+        },
+        {
+          "name": "United States",
+          "count": 1
+        }
+      ],
+      "referrers": [
+        {
+          "name": "Google",
+          "count": 1
+        }
+      ],
+      "browsers": [
+        {
+          "name": "Firefox",
+          "count": 9
+        },
+        {
+          "name": "Safari",
+          "count": 7
+        },
+        {
+          "name": "Chrome",
+          "count": 3
+        }
+      ],
+      "systems": [
+        {
+          "name": "macOS",
+          "count": 13
+        },
+        {
+          "name": "iOS",
+          "count": 3
+        },
+        {
+          "name": "Linux",
+          "count": 2
+        },
+        {
+          "name": "Windows",
+          "count": 1
+        }
+      ],
+      "sizes": [
+        {
+          "name": "Desktop",
+          "count": 10
+        },
+        {
+          "name": "Large desktop",
+          "count": 4
+        },
+        {
+          "name": "Phone",
+          "count": 3
+        },
+        {
+          "name": "Tablet",
+          "count": 2
+        }
+      ]
+    },
     "30d": {
       "start": "2026-11-04",
       "end": "2026-12-03",
