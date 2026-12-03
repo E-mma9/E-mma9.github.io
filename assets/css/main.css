@@ -114,17 +114,31 @@ main.wrap { padding-top: clamp(2.5rem, 7vw, 4.5rem); }
 }
 .hero h1 em { font-style: normal; color: var(--faint); }
 .avail {
-  display: inline-flex;
+  display: inline-block;
+  max-width: 100%;
   margin-bottom: 1.15rem;
-  padding: 0.28rem 0.75rem 0.28rem 0.65rem;
+  padding: 0.32rem 0.8rem 0.32rem 0.7rem;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   background: var(--surface);
+  line-height: 1.4;
 }
+.avail .status {
+  display: inline;
+  white-space: normal;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.avail .status::before {
+  display: inline-block;
+  vertical-align: 0.12em;
+  margin-right: 0.45rem;
+}
+.avail-tail { white-space: nowrap; }
 .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-.hero-badge { display: inline-flex; padding: 0.35rem 0.8rem; border: 1px solid var(--line-strong, #34343c); border-radius: 999px; background: var(--surface, #111114); transition: border-color .15s ease; }
+.hero-badge { display: inline-flex; max-width: 100%; min-width: 0; padding: 0.35rem 0.8rem; border: 1px solid var(--line-strong, #34343c); border-radius: 999px; background: var(--surface, #111114); transition: border-color .15s ease; }
 .hero-badge:hover { border-color: var(--accent); }
-.hero-badge .status { color: var(--text); gap: 0.5rem; }
+.hero-badge .status { color: var(--text); gap: 0.5rem; min-width: 0; white-space: normal; line-height: 1.35; }
 .badge-prefix { color: var(--muted); margin-right: -0.25rem; }
 .lead { margin-top: 1.4rem; font-size: clamp(1.05rem, 2.2vw, 1.2rem); color: var(--muted); max-width: 32em; text-wrap: pretty; }
 .hero-actions { margin-top: 2rem; display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; }
@@ -170,6 +184,7 @@ main.wrap { padding-top: clamp(2.5rem, 7vw, 4.5rem); }
 .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .chip {
   display: inline-flex; align-items: baseline; gap: 0.4rem;
+  max-width: 100%;
   padding: 0.34rem 0.75rem;
   background: var(--surface-2);
   border: 1px solid var(--line-strong);
@@ -253,6 +268,19 @@ div.card:hover { transform: none; background: var(--surface); border-color: var(
 .card:hover .arrow { transform: translate(2px, -2px); color: var(--text); }
 .card-title { font-size: 1.15rem; font-weight: 600; letter-spacing: -0.025em; margin-top: 0.4rem; }
 .card-tagline { color: var(--muted); font-size: 0.95rem; }
+.cred-highlight {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.cred-bit { display: inline-block; white-space: nowrap; }
+.cred-bit:not(:last-child)::after {
+  content: "·";
+  padding-left: 0.35em;
+  padding-right: 0.35em;
+}
 .card-tech { margin-top: auto; padding-top: 0.6rem; font-family: var(--mono); font-size: 0.74rem; color: var(--faint); }
 
 .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }

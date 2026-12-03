@@ -19,18 +19,19 @@ skills:
   - group: "Platform"
     items:
       - { name: "Azure", note: "AZ-104 · AZ-305" }
+      - { name: "Azure cost management (FinOps)" }
       - { name: "Azure Container Apps" }
       - { name: "Docker" }
-      - { name: "Kubernetes", note: "CKA prep" }
+      - { name: "Kubernetes · CKA in progress" }
       - { name: "Linux" }
       - { name: "PostgreSQL" }
   - group: "Automation"
     items:
       - { name: "Azure DevOps Pipelines" }
       - { name: "GitHub Actions" }
+      - { name: "Bicep" }
       - { name: "Terraform" }
       - { name: "Ansible" }
-      - { name: "Bicep" }
       - { name: "Git" }
   - group: "Security & observability"
     items:
@@ -61,7 +62,7 @@ experience:
     company: "Livio"
     period: "Apr 2025 – Aug 2026"
     highlights:
-      - "Co-designed and ran the identity platform of a healthcare organisation."
+      - "Ran hybrid identity (Entra ID, AD) for a healthcare organisation under ISO 27001 / NEN 7510."
     tech: ["Entra ID", "Hybrid identity", "Conditional Access", "RBAC", "Group Policy", "ISO 27001", "NEN 7510"]
 certifications:
   - name: "Microsoft Certified: Azure Solutions Architect Expert (AZ-305)"
@@ -98,3 +99,4 @@ education:
   degree: "BSc Cybersecurity & Cloud Engineering"
   school: "Saxion University of Applied Sciences"
   period: "2024 – 2028"
+  highlight: "Virtualisation 10 · Public & Hybrid Cloud 9 · Automated Infrastructures 9"

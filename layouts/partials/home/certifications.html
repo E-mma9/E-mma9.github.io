@@ -37,6 +37,7 @@
       </div>
       <h3 class="card-title">{{ .degree }}</h3>
       <p class="card-tagline">{{ .school }}</p>
+      {{ with .highlight }}<p class="cred-highlight">{{ range split . " · " }}<span class="cred-bit">{{ . }}</span>{{ end }}</p>{{ end }}
     </div>
     {{ end }}
   </div>
