@@ -610,9 +610,67 @@ a.tag:hover { color: var(--text); border-color: var(--line-strong); }
 /* ==== Bookshelf ==== */
 
 .bookshelf { max-width: 760px; }
-.bookshelf .article-title { margin-bottom: 0.35rem; }
+.bookshelf .article-title { margin-bottom: 0.85rem; }
 .shelf { list-style: none; padding: 0; border-top: 1px solid var(--line); }
-.shelf-item { padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+.shelf-item { border-bottom: 1px solid var(--line); }
+.shelf-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 0.8rem 0;
+  border-radius: 8px;
+}
+a.shelf-link { cursor: pointer; }
+a.shelf-link:hover .shelf-title { color: var(--accent); }
+a.shelf-link:hover .shelf-cover { border-color: var(--faint); }
+.shelf-cover {
+  position: relative;
+  flex: none;
+  width: 5.25rem;
+  aspect-ratio: 2 / 3;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: #f6f5f2;
+  transition: border-color .15s ease;
+}
+.shelf-cover img,
+.shelf-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.shelf-cover img { object-fit: cover; object-position: center; }
+.shelf-fallback {
+  display: flex;
+  flex-direction: column;
+  background: #f6f5f2;
+  color: #16161a;
+}
+.shelf-fallback-kicker {
+  flex: none;
+  padding: 0.38rem 0.4rem 0.32rem;
+  background: #141418;
+  color: #e4e4e7;
+  font-family: var(--mono);
+  font-size: 0.52rem;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  box-shadow: inset 0 -2px 0 #5b9cff;
+}
+.shelf-fallback-title {
+  padding: 0.42rem 0.4rem 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.shelf-copy { min-width: 0; flex: 1; padding-top: 0.05rem; }
 .shelf-head {
   display: flex;
   align-items: baseline;
@@ -625,8 +683,8 @@ a.tag:hover { color: var(--text); border-color: var(--line-strong); }
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.3;
+  transition: color .15s ease;
 }
-a.shelf-title:hover { color: var(--accent); }
 .shelf-year {
   flex: none;
   font-family: var(--mono);
@@ -637,4 +695,8 @@ a.shelf-title:hover { color: var(--accent); }
 .shelf-by { margin-top: 0.12rem; color: var(--muted); font-size: 0.88rem; line-height: 1.35; }
 .shelf-note { margin-top: 0.08rem; color: var(--faint); font-size: 0.9rem; line-height: 1.4; }
 .bookshelf-empty { margin-top: 1rem; color: var(--muted); font-size: 1.05rem; }
+@media (max-width: 560px) {
+  .shelf-link { gap: 0.7rem; padding: 0.7rem 0; }
+  .shelf-cover { width: 4.5rem; }
+}
 
