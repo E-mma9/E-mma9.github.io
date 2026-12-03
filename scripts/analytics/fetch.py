@@ -175,6 +175,7 @@ def build(token: str) -> dict:
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "ranges": {
+            "7d": period(token, (end - timedelta(days=6)).replace(hour=0, minute=0, second=0), end),
             "30d": period(token, (end - timedelta(days=29)).replace(hour=0, minute=0, second=0), end),
             "12m": period(token, (end - timedelta(days=364)).replace(hour=0, minute=0, second=0), end),
         },
