@@ -1,0 +1,19 @@
+# Books and papers shown on /bookshelf/.
+# File order is the page order. Copy a block to add an entry.
+# title, authors, year, and note are required. url is optional;
+# when set, the title links there.
+- title: "Gone in 8 Seconds: Uncovering Malicious Bots Operating on Public Container Registries"
+  authors: "Billy Tsouvalas, Nick Nikiforakis"
+  year: 2026
+  note: "Empirical honeytoken study on public container registries; inspired my research idea on measuring exposed Azure SAS keys in the wild."
+  url: "https://doi.org/10.1145/3830454.3846791"
+- title: "How Linux Works"
+  authors: "Brian Ward"
+  year: 2021
+  note: "Clear mental model of Linux internals, networking, and system administration under the hood."
+  url: "https://nostarch.com/howlinuxworks3"
+- title: "Designing Data-Intensive Applications"
+  authors: "Martin Kleppmann"
+  year: 2017
+  note: "Foundational framing for reliability, distributed state, and trade-offs in cloud infrastructure."
+  url: "https://dataintensive.net/"

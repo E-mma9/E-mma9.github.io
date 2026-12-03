@@ -95,7 +95,7 @@ echo "OK"
 # Only generated paths are removed; source dirs (content, layouts, assets, static,
 # config, data, docs, scripts) and .nojekyll/.gitignore are never touched.
 if [ "$deploy" -eq 1 ]; then
-  rm -rf about css tags categories posts projects series img analytics index.html index.xml sitemap.xml robots.txt
+  rm -rf about css tags categories posts projects series img analytics bookshelf index.html index.xml sitemap.xml robots.txt
   cp -R public/. .
   echo "DEPLOYED to repo root"
 fi

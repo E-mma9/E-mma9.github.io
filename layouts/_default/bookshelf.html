@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="bookshelf">
+  <h1 class="article-title">Bookshelf</h1>
+  {{ with site.Data.bookshelf }}
+  <ul class="shelf">
+    {{ range . }}
+    <li class="shelf-item">
+      <div class="shelf-head">
+        {{ if .url }}
+        <a class="shelf-title" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+        {{ else }}
+        <span class="shelf-title">{{ .title }}</span>
+        {{ end }}
+        <span class="shelf-year">{{ .year }}</span>
+      </div>
+      <p class="shelf-by">{{ .authors }}</p>
+      <p class="shelf-note">{{ .note }}</p>
+    </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="bookshelf-empty">Nothing here yet.</p>
+  {{ end }}
+</article>
+{{ end }}
