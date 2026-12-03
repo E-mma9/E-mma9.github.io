@@ -1,20 +1,38 @@
 {{ define "main" }}
 <article class="bookshelf">
   <h1 class="article-title">Bookshelf</h1>
-  {{ with site.Data.bookshelf }}
+  {{ with hugo.Data.bookshelf }}
   <ul class="shelf">
     {{ range . }}
     <li class="shelf-item">
-      <div class="shelf-head">
-        {{ if .url }}
-        <a class="shelf-title" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-        {{ else }}
-        <span class="shelf-title">{{ .title }}</span>
-        {{ end }}
-        <span class="shelf-year">{{ .year }}</span>
+      {{ if .url }}
+      <a class="shelf-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+      {{ else }}
+      <div class="shelf-link">
+      {{ end }}
+        <span class="shelf-cover">
+          {{ if .cover }}
+          <img src="{{ .cover | relURL }}" alt="" width="80" height="120" decoding="async">
+          {{ else }}
+          <span class="shelf-fallback" aria-hidden="true">
+            <span class="shelf-fallback-kicker">{{ .year }}</span>
+            <span class="shelf-fallback-title">{{ .title }}</span>
+          </span>
+          {{ end }}
+        </span>
+        <span class="shelf-copy">
+          <span class="shelf-head">
+            <span class="shelf-title">{{ .title }}</span>
+            <span class="shelf-year">{{ .year }}</span>
+          </span>
+          <p class="shelf-by">{{ .authors }}</p>
+          <p class="shelf-note">{{ .note }}</p>
+        </span>
+      {{ if .url }}
+      </a>
+      {{ else }}
       </div>
-      <p class="shelf-by">{{ .authors }}</p>
-      <p class="shelf-note">{{ .note }}</p>
+      {{ end }}
     </li>
     {{ end }}
   </ul>
