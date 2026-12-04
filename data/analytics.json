@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-03T18:09:36Z",
+  "generated_at": "2026-12-04T07:43:00Z",
   "ranges": {
     "7d": {
-      "start": "2026-11-27",
-      "end": "2026-12-03",
-      "total": 19,
-      "daily_average": 2.7,
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "total": 27,
+      "daily_average": 3.9,
       "busiest": {
         "day": "2026-11-29",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-27",
-          "visitors": 1
-        },
         {
           "day": "2026-11-28",
           "visitors": 0
@@ -37,14 +33,28 @@
         },
         {
           "day": "2026-12-03",
-          "visitors": 0
+          "visitors": 7
+        },
+        {
+          "day": "2026-12-04",
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 7
+          "count": 9
+        },
+        {
+          "path": "/projects",
+          "title": "Projects \u00b7 Emmanuel Tekle",
+          "count": 6
+        },
+        {
+          "path": "/analytics",
+          "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 4
         },
         {
           "path": "/posts",
@@ -52,13 +62,8 @@
           "count": 4
         },
         {
-          "path": "/projects",
-          "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 4
-        },
-        {
-          "path": "/analytics",
-          "title": "Analytics \u00b7 Emmanuel Tekle",
+          "path": "/bookshelf",
+          "title": "Bookshelf \u00b7 Emmanuel Tekle",
           "count": 3
         },
         {
@@ -70,67 +75,58 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 17
+          "count": 18
+        },
+        {
+          "name": "United States",
+          "count": 8
         },
         {
           "name": "Canada",
           "count": 1
-        },
-        {
-          "name": "United States",
-          "count": 1
         }
       ],
-      "referrers": [
-        {
-          "name": "Google",
-          "count": 1
-        }
-      ],
+      "referrers": [],
       "browsers": [
         {
-          "name": "Firefox",
-          "count": 9
+          "name": "Safari",
+          "count": 14
         },
         {
-          "name": "Safari",
-          "count": 7
+          "name": "Firefox",
+          "count": 11
         },
         {
           "name": "Chrome",
-          "count": 3
+          "count": 2
         }
       ],
       "systems": [
         {
           "name": "macOS",
-          "count": 13
+          "count": 15
         },
         {
           "name": "iOS",
-          "count": 3
+          "count": 10
         },
         {
           "name": "Linux",
           "count": 2
-        },
-        {
-          "name": "Windows",
-          "count": 1
         }
       ],
       "sizes": [
         {
           "name": "Desktop",
+          "count": 11
+        },
+        {
+          "name": "Phone",
           "count": 10
         },
         {
           "name": "Large desktop",
           "count": 4
-        },
-        {
-          "name": "Phone",
-          "count": 3
         },
         {
           "name": "Tablet",
@@ -139,19 +135,15 @@
       ]
     },
     "30d": {
-      "start": "2026-11-04",
-      "end": "2026-12-03",
-      "total": 80,
-      "daily_average": 2.7,
+      "start": "2026-11-05",
+      "end": "2026-12-04",
+      "total": 88,
+      "daily_average": 2.9,
       "busiest": {
         "day": "2026-11-29",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-04",
-          "visitors": 1
-        },
         {
           "day": "2026-11-05",
           "visitors": 0
@@ -266,19 +258,23 @@
         },
         {
           "day": "2026-12-03",
-          "visitors": 0
+          "visitors": 7
+        },
+        {
+          "day": "2026-12-04",
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 34
+          "count": 36
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 11
+          "count": 13
         },
         {
           "path": "/posts",
@@ -298,27 +294,27 @@
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 4
+        },
+        {
+          "path": "/bookshelf",
+          "title": "Bookshelf \u00b7 Emmanuel Tekle",
           "count": 3
         },
         {
           "path": "/posts/mini-payments-a-volume-for-postgres",
           "title": "Mini Payments: a volume for Postgres \u00b7 Emmanuel Tekle",
           "count": 3
-        },
-        {
-          "path": "/projects/ai-support-agent",
-          "title": "AI support agent in production \u00b7 Emmanuel Tekle",
-          "count": 3
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 76
+          "count": 77
         },
         {
           "name": "United States",
-          "count": 2
+          "count": 9
         },
         {
           "name": "Canada",
@@ -342,11 +338,11 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 37
+          "count": 39
         },
         {
           "name": "Safari",
-          "count": 30
+          "count": 36
         },
         {
           "name": "Chrome",
@@ -356,11 +352,11 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 43
+          "count": 45
         },
         {
           "name": "iOS",
-          "count": 26
+          "count": 32
         },
         {
           "name": "Android",
@@ -378,11 +374,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 42
+          "count": 44
         },
         {
           "name": "Phone",
-          "count": 32
+          "count": 38
         },
         {
           "name": "Large desktop",
@@ -395,19 +391,15 @@
       ]
     },
     "12m": {
-      "start": "2025-12-04",
-      "end": "2026-12-03",
-      "total": 223,
+      "start": "2025-12-05",
+      "end": "2026-12-04",
+      "total": 232,
       "daily_average": 0.6,
       "busiest": {
         "day": "2026-08-24",
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-04",
-          "visitors": 0
-        },
         {
           "day": "2025-12-05",
           "visitors": 0
@@ -1862,19 +1854,23 @@
         },
         {
           "day": "2026-12-03",
-          "visitors": 0
+          "visitors": 7
+        },
+        {
+          "day": "2026-12-04",
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 105
+          "count": 108
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 28
+          "count": 30
         },
         {
           "path": "/posts",
@@ -1910,11 +1906,11 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 185
+          "count": 187
         },
         {
           "name": "United States",
-          "count": 22
+          "count": 29
         },
         {
           "name": "Canada",
@@ -1962,11 +1958,11 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 108
+          "count": 110
         },
         {
           "name": "Safari",
-          "count": 63
+          "count": 70
         },
         {
           "name": "Chrome",
@@ -1976,7 +1972,7 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 79
+          "count": 81
         },
         {
           "name": "Windows",
@@ -1984,7 +1980,7 @@
         },
         {
           "name": "iOS",
-          "count": 53
+          "count": 60
         },
         {
           "name": "Linux",
@@ -1998,11 +1994,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 137
+          "count": 139
         },
         {
           "name": "Phone",
-          "count": 59
+          "count": 66
         },
         {
           "name": "Tablet",
