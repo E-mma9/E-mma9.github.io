@@ -15,6 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +35,21 @@ jobs:
 
       - name: Commit analytics
         run: |
+          rm -f data/analytics.json.tmp
+          python3 - <<'PY'
+          import json, sys
+          data = json.load(open("data/analytics.json"))
+          ranges = data.get("ranges") or {}
+          missing = [
+              key for key in ("7d", "30d", "12m")
+              if not isinstance(ranges.get(key), dict) or "total" not in ranges[key]
+          ]
+          if missing or "generated_at" not in data:
+              sys.exit(
+                  "refusing to commit incomplete analytics.json"
+                  + (f" (missing {', '.join(missing)})" if missing else "")
+              )
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A

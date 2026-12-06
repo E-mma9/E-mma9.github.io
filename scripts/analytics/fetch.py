@@ -3,10 +3,18 @@
 
 Reads GOATCOUNTER_TOKEN from the environment. The token is sent only as an
 Authorization header and is never printed or written to disk.
+
+GoatCounter answers 401 when the token is missing or unknown, and 403 when it
+lacks the Read statistics permission. Those fail immediately. 404, 429, and
+5xx are retried with backoff: a 404 body is always {"error":"not found"}
+(unmatched routes and empty query results share that text), and the API rate
+limit is 4 requests/second plus 500/hour. The output file is replaced only
+after a complete fetch, so a failed run leaves the last good copy in place.
 """
 
 from __future__ import annotations
 
+import io
 import json
 import os
 import sys
@@ -21,6 +29,33 @@ API = "https://emmanueltekle.goatcounter.com/api/v0"
 OUT = Path(__file__).resolve().parents[2] / "data" / "analytics.json"
 LIMIT = 8
 PAUSE = 0.3
+# GoatCounter APIPermStats (Read statistics). See goatcounter/api_token.go.
+STATS_PERMISSION = 64
+MAX_ATTEMPTS = 6
+RETRY_STATUSES = {404, 408, 425, 429, 500, 502, 503, 504}
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        body = fp.read() if fp is not None else b""
+        if fp is not None:
+            fp.close()
+        raise urllib.error.HTTPError(
+            req.full_url, code, msg, headers, io.BytesIO(body)
+        )
+
+
+def urlopen(request, timeout=60):
+    opener = urllib.request.build_opener(_NoRedirect)
+    return opener.open(request, timeout=timeout)
+
+
+def sleep(seconds: float) -> None:
+    time.sleep(seconds)
+
+
+class GoatCounterError(Exception):
+    pass
 
 SIZE_LABELS = {
     "phone": "Phone",
@@ -32,11 +67,47 @@ SIZE_LABELS = {
 }
 
 
-def get(path: str, token: str, params: dict | None = None) -> dict:
-    query = urllib.parse.urlencode(params or {}, doseq=True)
-    url = f"{API}{path}"
-    if query:
-        url = f"{url}?{query}"
+def redact(text: str, token: str) -> str:
+    if token and token in text:
+        return text.replace(token, "***")
+    return text
+
+
+def header(headers, name: str) -> str | None:
+    if headers is None:
+        return None
+    value = headers.get(name)
+    if value is None:
+        return None
+    return str(value)
+
+
+def retry_wait(headers, delay: float) -> float:
+    raw = header(headers, "Retry-After")
+    if raw:
+        try:
+            return min(30.0, max(delay, float(raw)))
+        except ValueError:
+            pass
+    return min(30.0, delay)
+
+
+def auth_message(status: int, detail: str) -> str:
+    if status == 401:
+        return (
+            "GoatCounter returned 401. The GOATCOUNTER_TOKEN secret is missing, "
+            "revoked, or not an API token. Create a key in GoatCounter under the "
+            "username menu → API, enable Read statistics, and store only the token "
+            f"value. Detail: {detail}"
+        )
+    return (
+        "GoatCounter returned 403. GOATCOUNTER_TOKEN does not have the access this "
+        "sync needs. Edit that API key and enable Read statistics (stats). "
+        f"Detail: {detail}"
+    )
+
+
+def perform(url: str, token: str) -> tuple[int, object, bytes]:
     request = urllib.request.Request(
         url,
         headers={
@@ -44,17 +115,92 @@ def get(path: str, token: str, params: dict | None = None) -> dict:
             "Content-Type": "application/json",
             "Accept": "application/json",
         },
+        method="GET",
     )
     try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            payload = json.loads(response.read().decode("utf-8"))
+        with urlopen(request, timeout=60) as response:
+            return response.status, response.headers, response.read()
     except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")[:300]
-        raise SystemExit(f"GoatCounter {path} returned {exc.code}: {detail}") from exc
-    time.sleep(PAUSE)
-    if isinstance(payload, dict) and payload.get("error"):
-        raise SystemExit(f"GoatCounter {path} error: {payload['error']}")
-    return payload
+        try:
+            return exc.code, exc.headers, exc.read()
+        finally:
+            exc.close()
+
+
+def get(path: str, token: str, params: dict | None = None) -> dict:
+    query = urllib.parse.urlencode(params or {}, doseq=True)
+    url = f"{API}{path}"
+    if query:
+        url = f"{url}?{query}"
+    delay = 1.0
+    last_status = 0
+    last_detail = ""
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            status, headers, raw = perform(url, token)
+        except urllib.error.URLError as exc:
+            status, headers = 0, None
+            raw = str(exc.reason).encode("utf-8", errors="replace")
+        detail = redact(raw.decode("utf-8", errors="replace")[:300], token)
+        if 200 <= status < 300:
+            try:
+                payload = json.loads(raw.decode("utf-8"))
+            except json.JSONDecodeError as exc:
+                raise GoatCounterError(
+                    f"GoatCounter {path} returned {status} with a body that is not JSON. "
+                    "data/analytics.json was not modified."
+                ) from exc
+            if isinstance(payload, dict) and (payload.get("error") or payload.get("errors")):
+                message = payload.get("error") or payload.get("errors")
+                raise GoatCounterError(
+                    f"GoatCounter {path} error: {message}. data/analytics.json was not modified."
+                )
+            sleep(PAUSE)
+            return payload
+        last_status, last_detail = status, detail
+        if 300 <= status < 400:
+            raise GoatCounterError(
+                f"GoatCounter {path} returned {status} redirect and it was not followed. "
+                "Send the API token as Authorization: Bearer, not as a cookie. "
+                "data/analytics.json was not modified."
+            )
+        if status in (401, 403):
+            raise GoatCounterError(auth_message(status, detail))
+        if status not in RETRY_STATUSES and status != 0:
+            raise GoatCounterError(
+                f"GoatCounter {path} returned {status}: {detail}. "
+                "data/analytics.json was not modified."
+            )
+        if attempt == MAX_ATTEMPTS:
+            break
+        wait = retry_wait(headers, delay)
+        print(
+            f"GoatCounter {path} returned {status or 'network error'}; "
+            f"retry {attempt}/{MAX_ATTEMPTS - 1} in {wait:.1f}s",
+            file=sys.stderr,
+        )
+        sleep(wait)
+        delay = min(delay * 2, 16.0)
+    kind = last_status or "network error"
+    raise GoatCounterError(
+        f"GoatCounter {path} returned {kind} after {MAX_ATTEMPTS} attempts: {last_detail}. "
+        "data/analytics.json was not modified."
+    )
+
+
+def ensure_access(token: str) -> None:
+    payload = get("/me", token)
+    raw = (payload.get("token") or {}).get("permissions") if isinstance(payload, dict) else None
+    try:
+        permissions = int(raw)
+    except (TypeError, ValueError):
+        permissions = 0
+    if (permissions & STATS_PERMISSION) == 0:
+        raise GoatCounterError(
+            "GOATCOUNTER_TOKEN does not include the Read statistics permission. "
+            "In GoatCounter, open the username menu → API, edit this key, and enable "
+            "Read statistics. data/analytics.json was not modified."
+        )
 
 
 def iso(moment: datetime) -> str:
@@ -182,15 +328,57 @@ def build(token: str) -> dict:
     }
 
 
-def main() -> int:
+def write_output(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".json.tmp")
+    try:
+        temporary.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
+
+
+def dry_run() -> int:
+    token = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
+    print(f"dry-run: api={API}")
+    print(f"dry-run: GOATCOUNTER_TOKEN length={len(token)}")
+    print(
+        "dry-run: would GET /me, then /stats/total, /stats/hits, "
+        "/stats/locations, /stats/toprefs, /stats/browsers, /stats/systems, "
+        "/stats/sizes for 7d, 30d, and 12m"
+    )
+    print("dry-run: no request sent, analytics.json not modified")
+    return 0
+
+
+def main(argv: list[str] | None = None, out_path: Path | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    if "--dry-run" in args:
+        return dry_run()
     token = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
     if not token:
-        print("GOATCOUNTER_TOKEN is not set", file=sys.stderr)
+        print(
+            "GOATCOUNTER_TOKEN is not set. Add a repository secret named "
+            "GOATCOUNTER_TOKEN containing a GoatCounter API key with the "
+            "Read statistics permission (username menu → API).",
+            file=sys.stderr,
+        )
         return 1
-    payload = build(token)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote {OUT.relative_to(OUT.parents[2])}")
+    print(f"GOATCOUNTER_TOKEN length={len(token)}", file=sys.stderr)
+    destination = out_path or OUT
+    try:
+        ensure_access(token)
+        payload = build(token)
+    except GoatCounterError as exc:
+        print(redact(str(exc), token), file=sys.stderr)
+        return 1
+    write_output(destination, payload)
+    try:
+        shown = destination.relative_to(destination.parents[2])
+    except (ValueError, IndexError):
+        shown = destination
+    print(f"wrote {shown}")
     return 0
 
 

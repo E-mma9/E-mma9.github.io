@@ -1,5 +1,6 @@
 # Hugo build artifacts
 public/
+data/*.json.tmp
 
 # Local venv for scripts/cv/generate.sh
 scripts/cv/.venv/
