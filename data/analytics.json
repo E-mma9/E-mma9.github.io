@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-07T07:46:59Z",
+  "generated_at": "2026-12-08T01:45:30Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "total": 18,
-      "daily_average": 2.6,
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "total": 29,
+      "daily_average": 4.1,
       "busiest": {
-        "day": "2026-12-03",
-        "visitors": 7
+        "day": "2026-12-07",
+        "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-12-01",
-          "visitors": 1
-        },
         {
           "day": "2026-12-02",
           "visitors": 0
@@ -37,6 +33,10 @@
         },
         {
           "day": "2026-12-07",
+          "visitors": 12
+        },
+        {
+          "day": "2026-12-08",
           "visitors": 0
         }
       ],
@@ -44,36 +44,37 @@
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 8
+          "count": 10
         },
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
-          "count": 4
+          "count": 7
         },
         {
           "path": "/bookshelf",
           "title": "Bookshelf \u00b7 Emmanuel Tekle",
-          "count": 4
+          "count": 7
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 2
+          "count": 4
+        },
+        {
+          "path": "/posts",
+          "title": "Blog \u00b7 Emmanuel Tekle",
+          "count": 1
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 10
+          "count": 22
         },
         {
           "name": "United States",
           "count": 7
-        },
-        {
-          "name": "Canada",
-          "count": 1
         }
       ],
       "referrers": [
@@ -85,64 +86,52 @@
       "browsers": [
         {
           "name": "Safari",
-          "count": 11
+          "count": 19
         },
         {
           "name": "Firefox",
-          "count": 4
+          "count": 8
         },
         {
           "name": "Chrome",
-          "count": 3
+          "count": 2
         }
       ],
       "systems": [
         {
           "name": "iOS",
-          "count": 11
+          "count": 19
         },
         {
           "name": "macOS",
-          "count": 4
+          "count": 8
         },
         {
           "name": "Windows",
           "count": 2
-        },
-        {
-          "name": "Linux",
-          "count": 1
         }
       ],
       "sizes": [
         {
           "name": "Phone",
-          "count": 11
+          "count": 19
         },
         {
           "name": "Desktop",
-          "count": 6
-        },
-        {
-          "name": "Tablet",
-          "count": 1
+          "count": 10
         }
       ]
     },
     "30d": {
-      "start": "2026-11-08",
-      "end": "2026-12-07",
-      "total": 89,
-      "daily_average": 3.0,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "total": 95,
+      "daily_average": 3.2,
       "busiest": {
-        "day": "2026-11-29",
+        "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-08",
-          "visitors": 6
-        },
         {
           "day": "2026-11-09",
           "visitors": 5
@@ -257,6 +246,10 @@
         },
         {
           "day": "2026-12-07",
+          "visitors": 12
+        },
+        {
+          "day": "2026-12-08",
           "visitors": 0
         }
       ],
@@ -264,48 +257,48 @@
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 38
+          "count": 39
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 12
-        },
-        {
-          "path": "/posts",
-          "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 9
+          "count": 13
         },
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 10
+        },
+        {
+          "path": "/posts",
+          "title": "Blog \u00b7 Emmanuel Tekle",
+          "count": 10
+        },
+        {
+          "path": "/bookshelf",
+          "title": "Bookshelf \u00b7 Emmanuel Tekle",
           "count": 7
         },
         {
           "path": "/projects/monitoring-homelab",
           "title": "Monitoring Homelab \u00b7 Emmanuel Tekle",
-          "count": 5
-        },
-        {
-          "path": "/bookshelf",
-          "title": "Bookshelf \u00b7 Emmanuel Tekle",
-          "count": 4
-        },
-        {
-          "path": "/projects/mini-payments-api",
-          "title": "Mini Payments API \u00b7 Emmanuel Tekle",
           "count": 4
         },
         {
           "path": "/posts/mini-payments-a-volume-for-postgres",
           "title": "Mini Payments: a volume for Postgres \u00b7 Emmanuel Tekle",
           "count": 3
+        },
+        {
+          "path": "/projects/mini-payments-api",
+          "title": "Mini Payments API \u00b7 Emmanuel Tekle",
+          "count": 3
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 78
+          "count": 84
         },
         {
           "name": "United States",
@@ -337,11 +330,11 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 40
+          "count": 44
         },
         {
           "name": "Safari",
-          "count": 40
+          "count": 42
         },
         {
           "name": "Chrome",
@@ -351,11 +344,11 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 46
+          "count": 50
         },
         {
           "name": "iOS",
-          "count": 36
+          "count": 38
         },
         {
           "name": "Windows",
@@ -369,11 +362,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 47
+          "count": 51
         },
         {
           "name": "Phone",
-          "count": 36
+          "count": 38
         },
         {
           "name": "Large desktop",
@@ -386,19 +379,15 @@
       ]
     },
     "12m": {
-      "start": "2025-12-08",
-      "end": "2026-12-07",
-      "total": 240,
+      "start": "2025-12-09",
+      "end": "2026-12-08",
+      "total": 252,
       "daily_average": 0.7,
       "busiest": {
         "day": "2026-08-24",
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-08",
-          "visitors": 0
-        },
         {
           "day": "2025-12-09",
           "visitors": 0
@@ -1853,6 +1842,10 @@
         },
         {
           "day": "2026-12-07",
+          "visitors": 12
+        },
+        {
+          "day": "2026-12-08",
           "visitors": 0
         }
       ],
@@ -1860,22 +1853,27 @@
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 112
+          "count": 115
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 30
+          "count": 32
         },
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 25
+          "count": 26
         },
         {
           "path": "/about",
           "title": "About \u00b7 Emmanuel Tekle",
           "count": 14
+        },
+        {
+          "path": "/analytics",
+          "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 10
         },
         {
           "path": "/projects/monitoring-homelab",
@@ -1891,17 +1889,12 @@
           "path": "/projects/linux-security-hardening",
           "title": "Linux Security Hardening \u00b7 Emmanuel Tekle",
           "count": 8
-        },
-        {
-          "path": "/analytics",
-          "title": "Analytics \u00b7 Emmanuel Tekle",
-          "count": 7
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 195
+          "count": 207
         },
         {
           "name": "United States",
@@ -1957,11 +1950,11 @@
       "browsers": [
         {
           "name": "Firefox",
-          "count": 112
+          "count": 116
         },
         {
           "name": "Safari",
-          "count": 74
+          "count": 82
         },
         {
           "name": "Chrome",
@@ -1971,15 +1964,15 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 83
+          "count": 87
+        },
+        {
+          "name": "iOS",
+          "count": 72
         },
         {
           "name": "Windows",
           "count": 70
-        },
-        {
-          "name": "iOS",
-          "count": 64
         },
         {
           "name": "Linux",
@@ -1993,11 +1986,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 143
+          "count": 147
         },
         {
           "name": "Phone",
-          "count": 70
+          "count": 78
         },
         {
           "name": "Tablet",
