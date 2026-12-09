@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T18:01:42Z",
+  "generated_at": "2026-12-09T10:55:08Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-02",
-      "end": "2026-12-08",
+      "start": "2026-12-03",
+      "end": "2026-12-09",
       "total": 29,
       "daily_average": 4.1,
       "busiest": {
@@ -11,10 +11,6 @@
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-12-02",
-          "visitors": 0
-        },
         {
           "day": "2026-12-03",
           "visitors": 7
@@ -37,6 +33,10 @@
         },
         {
           "day": "2026-12-08",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-09",
           "visitors": 0
         }
       ],
@@ -123,19 +123,15 @@
       ]
     },
     "30d": {
-      "start": "2026-11-09",
-      "end": "2026-12-08",
-      "total": 95,
-      "daily_average": 3.2,
+      "start": "2026-11-10",
+      "end": "2026-12-09",
+      "total": 90,
+      "daily_average": 3.0,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-09",
-          "visitors": 5
-        },
         {
           "day": "2026-11-10",
           "visitors": 4
@@ -251,18 +247,22 @@
         {
           "day": "2026-12-08",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-09",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 39
+          "count": 36
         },
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 13
+          "count": 12
         },
         {
           "path": "/analytics",
@@ -290,15 +290,15 @@
           "count": 3
         },
         {
-          "path": "/projects/mini-payments-api",
-          "title": "Mini Payments API \u00b7 Emmanuel Tekle",
-          "count": 3
+          "path": "/projects/ai-support-agent",
+          "title": "AI support agent in production \u00b7 Emmanuel Tekle",
+          "count": 2
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 84
+          "count": 79
         },
         {
           "name": "United States",
@@ -321,20 +321,16 @@
         {
           "name": "Google",
           "count": 1
-        },
-        {
-          "name": "www.linkedin.com",
-          "count": 1
         }
       ],
       "browsers": [
         {
           "name": "Firefox",
-          "count": 44
+          "count": 41
         },
         {
           "name": "Safari",
-          "count": 42
+          "count": 40
         },
         {
           "name": "Chrome",
@@ -344,11 +340,11 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 50
+          "count": 47
         },
         {
           "name": "iOS",
-          "count": 38
+          "count": 36
         },
         {
           "name": "Windows",
@@ -362,11 +358,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 51
+          "count": 48
         },
         {
           "name": "Phone",
-          "count": 38
+          "count": 36
         },
         {
           "name": "Large desktop",
@@ -379,8 +375,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-09",
-      "end": "2026-12-08",
+      "start": "2025-12-10",
+      "end": "2026-12-09",
       "total": 252,
       "daily_average": 0.7,
       "busiest": {
@@ -388,10 +384,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-09",
-          "visitors": 0
-        },
         {
           "day": "2025-12-10",
           "visitors": 0
@@ -1846,6 +1838,10 @@
         },
         {
           "day": "2026-12-08",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-09",
           "visitors": 0
         }
       ],
