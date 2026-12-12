@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-11T14:44:16Z",
+  "generated_at": "2026-12-12T09:20:08Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-05",
-      "end": "2026-12-11",
-      "total": 20,
-      "daily_average": 2.9,
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "total": 18,
+      "daily_average": 2.6,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-12-05",
-          "visitors": 2
-        },
         {
           "day": "2026-12-06",
           "visitors": 6
@@ -38,18 +34,22 @@
         {
           "day": "2026-12-11",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-12",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 7
+          "count": 6
         },
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
-          "count": 6
+          "count": 5
         },
         {
           "path": "/bookshelf",
@@ -70,7 +70,7 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 20
+          "count": 18
         }
       ],
       "referrers": [
@@ -86,7 +86,7 @@
         },
         {
           "name": "Firefox",
-          "count": 6
+          "count": 4
         },
         {
           "name": "Chrome",
@@ -100,7 +100,7 @@
         },
         {
           "name": "macOS",
-          "count": 6
+          "count": 4
         },
         {
           "name": "Windows",
@@ -114,24 +114,20 @@
         },
         {
           "name": "Desktop",
-          "count": 8
+          "count": 6
         }
       ]
     },
     "30d": {
-      "start": "2026-11-12",
-      "end": "2026-12-11",
-      "total": 77,
-      "daily_average": 2.6,
+      "start": "2026-11-13",
+      "end": "2026-12-12",
+      "total": 75,
+      "daily_average": 2.5,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-12",
-          "visitors": 2
-        },
         {
           "day": "2026-11-13",
           "visitors": 1
@@ -247,13 +243,17 @@
         {
           "day": "2026-12-11",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-12",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 31
+          "count": 29
         },
         {
           "path": "/projects",
@@ -294,7 +294,7 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 66
+          "count": 64
         },
         {
           "name": "United States",
@@ -322,7 +322,7 @@
       "browsers": [
         {
           "name": "Safari",
-          "count": 35
+          "count": 34
         },
         {
           "name": "Firefox",
@@ -330,17 +330,17 @@
         },
         {
           "name": "Chrome",
-          "count": 9
+          "count": 8
         }
       ],
       "systems": [
         {
           "name": "macOS",
-          "count": 39
+          "count": 38
         },
         {
           "name": "iOS",
-          "count": 31
+          "count": 30
         },
         {
           "name": "Windows",
@@ -354,11 +354,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 40
+          "count": 39
         },
         {
           "name": "Phone",
-          "count": 31
+          "count": 30
         },
         {
           "name": "Large desktop",
@@ -371,8 +371,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-12",
-      "end": "2026-12-11",
+      "start": "2025-12-13",
+      "end": "2026-12-12",
       "total": 252,
       "daily_average": 0.7,
       "busiest": {
@@ -380,10 +380,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-12",
-          "visitors": 0
-        },
         {
           "day": "2025-12-13",
           "visitors": 0
@@ -1838,6 +1834,10 @@
         },
         {
           "day": "2026-12-11",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-12",
           "visitors": 0
         }
       ],
