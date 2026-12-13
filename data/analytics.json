@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T04:14:15Z",
+  "generated_at": "2026-12-13T21:15:33Z",
   "ranges": {
     "7d": {
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "total": 12,
-      "daily_average": 1.7,
+      "total": 13,
+      "daily_average": 1.9,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
@@ -37,14 +37,14 @@
         },
         {
           "day": "2026-12-13",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 3
+          "count": 4
         },
         {
           "path": "/analytics",
@@ -71,9 +71,18 @@
         {
           "name": "Netherlands",
           "count": 12
+        },
+        {
+          "name": "Saudi Arabia",
+          "count": 1
         }
       ],
-      "referrers": [],
+      "referrers": [
+        {
+          "name": "Google",
+          "count": 1
+        }
+      ],
       "browsers": [
         {
           "name": "Safari",
@@ -82,6 +91,10 @@
         {
           "name": "Firefox",
           "count": 4
+        },
+        {
+          "name": "Chrome",
+          "count": 1
         }
       ],
       "systems": [
@@ -91,7 +104,7 @@
         },
         {
           "name": "macOS",
-          "count": 4
+          "count": 5
         }
       ],
       "sizes": [
@@ -101,14 +114,14 @@
         },
         {
           "name": "Desktop",
-          "count": 4
+          "count": 5
         }
       ]
     },
     "30d": {
       "start": "2026-11-14",
       "end": "2026-12-13",
-      "total": 74,
+      "total": 75,
       "daily_average": 2.5,
       "busiest": {
         "day": "2026-12-07",
@@ -233,14 +246,14 @@
         },
         {
           "day": "2026-12-13",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 28
+          "count": 29
         },
         {
           "path": "/projects",
@@ -294,16 +307,20 @@
         {
           "name": "Italy",
           "count": 1
+        },
+        {
+          "name": "Saudi Arabia",
+          "count": 1
         }
       ],
       "referrers": [
         {
-          "name": "Yahoo",
+          "name": "Google",
           "count": 2
         },
         {
-          "name": "Google",
-          "count": 1
+          "name": "Yahoo",
+          "count": 2
         }
       ],
       "browsers": [
@@ -317,13 +334,13 @@
         },
         {
           "name": "Chrome",
-          "count": 8
+          "count": 9
         }
       ],
       "systems": [
         {
           "name": "macOS",
-          "count": 38
+          "count": 39
         },
         {
           "name": "iOS",
@@ -341,7 +358,7 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 39
+          "count": 40
         },
         {
           "name": "Phone",
@@ -360,7 +377,7 @@
     "12m": {
       "start": "2025-12-14",
       "end": "2026-12-13",
-      "total": 252,
+      "total": 253,
       "daily_average": 0.7,
       "busiest": {
         "day": "2026-08-24",
@@ -1825,14 +1842,14 @@
         },
         {
           "day": "2026-12-13",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 115
+          "count": 116
         },
         {
           "path": "/projects",
@@ -1907,7 +1924,7 @@
       "referrers": [
         {
           "name": "Google",
-          "count": 13
+          "count": 14
         },
         {
           "name": "Yahoo",
@@ -1937,13 +1954,13 @@
         },
         {
           "name": "Chrome",
-          "count": 52
+          "count": 53
         }
       ],
       "systems": [
         {
           "name": "macOS",
-          "count": 87
+          "count": 88
         },
         {
           "name": "iOS",
@@ -1965,7 +1982,7 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 147
+          "count": 148
         },
         {
           "name": "Phone",
