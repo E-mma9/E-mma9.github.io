@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-13T21:15:33Z",
+  "generated_at": "2026-12-14T13:41:03Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-07",
-      "end": "2026-12-13",
-      "total": 13,
-      "daily_average": 1.9,
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "total": 1,
+      "daily_average": 0.1,
       "busiest": {
-        "day": "2026-12-07",
-        "visitors": 12
+        "day": "2026-12-13",
+        "visitors": 1
       },
       "days": [
-        {
-          "day": "2026-12-07",
-          "visitors": 12
-        },
         {
           "day": "2026-12-08",
           "visitors": 0
@@ -38,40 +34,20 @@
         {
           "day": "2026-12-13",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-14",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 4
-        },
-        {
-          "path": "/analytics",
-          "title": "Analytics \u00b7 Emmanuel Tekle",
-          "count": 3
-        },
-        {
-          "path": "/bookshelf",
-          "title": "Bookshelf \u00b7 Emmanuel Tekle",
-          "count": 3
-        },
-        {
-          "path": "/projects",
-          "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 2
-        },
-        {
-          "path": "/posts",
-          "title": "Blog \u00b7 Emmanuel Tekle",
           "count": 1
         }
       ],
       "countries": [
-        {
-          "name": "Netherlands",
-          "count": 12
-        },
         {
           "name": "Saudi Arabia",
           "count": 1
@@ -85,42 +61,26 @@
       ],
       "browsers": [
         {
-          "name": "Safari",
-          "count": 8
-        },
-        {
-          "name": "Firefox",
-          "count": 4
-        },
-        {
           "name": "Chrome",
           "count": 1
         }
       ],
       "systems": [
         {
-          "name": "iOS",
-          "count": 8
-        },
-        {
           "name": "macOS",
-          "count": 5
+          "count": 1
         }
       ],
       "sizes": [
         {
-          "name": "Phone",
-          "count": 8
-        },
-        {
           "name": "Desktop",
-          "count": 5
+          "count": 1
         }
       ]
     },
     "30d": {
-      "start": "2026-11-14",
-      "end": "2026-12-13",
+      "start": "2026-11-15",
+      "end": "2026-12-14",
       "total": 75,
       "daily_average": 2.5,
       "busiest": {
@@ -128,10 +88,6 @@
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-14",
-          "visitors": 0
-        },
         {
           "day": "2026-11-15",
           "visitors": 1
@@ -247,6 +203,10 @@
         {
           "day": "2026-12-13",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-14",
+          "visitors": 0
         }
       ],
       "pages": [
@@ -375,8 +335,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-14",
-      "end": "2026-12-13",
+      "start": "2025-12-15",
+      "end": "2026-12-14",
       "total": 253,
       "daily_average": 0.7,
       "busiest": {
@@ -384,10 +344,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-14",
-          "visitors": 0
-        },
         {
           "day": "2025-12-15",
           "visitors": 0
@@ -1843,6 +1799,10 @@
         {
           "day": "2026-12-13",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-14",
+          "visitors": 0
         }
       ],
       "pages": [
