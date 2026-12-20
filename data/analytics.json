@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T04:38:38Z",
+  "generated_at": "2026-12-20T11:55:10Z",
   "ranges": {
     "7d": {
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "total": 5,
-      "daily_average": 0.7,
+      "total": 6,
+      "daily_average": 0.9,
       "busiest": {
         "day": "2026-12-19",
         "visitors": 2
@@ -37,27 +37,27 @@
         },
         {
           "day": "2026-12-20",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 5
+          "count": 6
         }
       ],
       "countries": [
+        {
+          "name": "Netherlands",
+          "count": 2
+        },
         {
           "name": "United States",
           "count": 2
         },
         {
           "name": "Italy",
-          "count": 1
-        },
-        {
-          "name": "Netherlands",
           "count": 1
         },
         {
@@ -72,11 +72,11 @@
           "count": 3
         },
         {
-          "name": "Firefox",
-          "count": 1
+          "name": "Safari",
+          "count": 2
         },
         {
-          "name": "Safari",
+          "name": "Firefox",
           "count": 1
         }
       ],
@@ -86,11 +86,11 @@
           "count": 2
         },
         {
-          "name": "Windows",
-          "count": 1
+          "name": "iOS",
+          "count": 2
         },
         {
-          "name": "iOS",
+          "name": "Windows",
           "count": 1
         },
         {
@@ -104,20 +104,20 @@
           "count": 2
         },
         {
-          "name": "Tablet",
+          "name": "Phone",
           "count": 2
         },
         {
-          "name": "Phone",
-          "count": 1
+          "name": "Tablet",
+          "count": 2
         }
       ]
     },
     "30d": {
       "start": "2026-11-21",
       "end": "2026-12-20",
-      "total": 73,
-      "daily_average": 2.4,
+      "total": 74,
+      "daily_average": 2.5,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
@@ -241,14 +241,14 @@
         },
         {
           "day": "2026-12-20",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 29
+          "count": 30
         },
         {
           "path": "/projects",
@@ -289,7 +289,7 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 58
+          "count": 59
         },
         {
           "name": "United States",
@@ -329,7 +329,7 @@
         },
         {
           "name": "Safari",
-          "count": 30
+          "count": 31
         },
         {
           "name": "Chrome",
@@ -343,7 +343,7 @@
         },
         {
           "name": "iOS",
-          "count": 26
+          "count": 27
         },
         {
           "name": "Linux",
@@ -361,7 +361,7 @@
         },
         {
           "name": "Phone",
-          "count": 26
+          "count": 27
         },
         {
           "name": "Large desktop",
@@ -376,7 +376,7 @@
     "12m": {
       "start": "2025-12-21",
       "end": "2026-12-20",
-      "total": 258,
+      "total": 259,
       "daily_average": 0.7,
       "busiest": {
         "day": "2026-08-24",
@@ -1841,14 +1841,14 @@
         },
         {
           "day": "2026-12-20",
-          "visitors": 0
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 121
+          "count": 122
         },
         {
           "path": "/projects",
@@ -1889,7 +1889,7 @@
       "countries": [
         {
           "name": "Netherlands",
-          "count": 208
+          "count": 209
         },
         {
           "name": "United States",
@@ -1949,7 +1949,7 @@
         },
         {
           "name": "Safari",
-          "count": 83
+          "count": 84
         },
         {
           "name": "Chrome",
@@ -1963,7 +1963,7 @@
         },
         {
           "name": "iOS",
-          "count": 73
+          "count": 74
         },
         {
           "name": "Windows",
@@ -1985,7 +1985,7 @@
         },
         {
           "name": "Phone",
-          "count": 79
+          "count": 80
         },
         {
           "name": "Tablet",
