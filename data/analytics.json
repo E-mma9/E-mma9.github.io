@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:54:46Z",
+  "generated_at": "2026-12-23T05:42:56Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-16",
-      "end": "2026-12-22",
-      "total": 6,
-      "daily_average": 0.9,
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "total": 5,
+      "daily_average": 0.7,
       "busiest": {
         "day": "2026-12-19",
         "visitors": 2
       },
       "days": [
-        {
-          "day": "2026-12-16",
-          "visitors": 1
-        },
         {
           "day": "2026-12-17",
           "visitors": 1
@@ -38,13 +34,17 @@
         {
           "day": "2026-12-22",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-23",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 6
+          "count": 5
         }
       ],
       "countries": [
@@ -59,17 +59,13 @@
         {
           "name": "Italy",
           "count": 1
-        },
-        {
-          "name": "Poland",
-          "count": 1
         }
       ],
       "referrers": [],
       "browsers": [
         {
           "name": "Chrome",
-          "count": 4
+          "count": 3
         },
         {
           "name": "Safari",
@@ -78,12 +74,12 @@
       ],
       "systems": [
         {
-          "name": "Linux",
+          "name": "iOS",
           "count": 2
         },
         {
-          "name": "iOS",
-          "count": 2
+          "name": "Linux",
+          "count": 1
         },
         {
           "name": "Windows",
@@ -105,24 +101,20 @@
         },
         {
           "name": "Tablet",
-          "count": 2
+          "count": 1
         }
       ]
     },
     "30d": {
-      "start": "2026-11-23",
-      "end": "2026-12-22",
-      "total": 75,
-      "daily_average": 2.5,
+      "start": "2026-11-24",
+      "end": "2026-12-23",
+      "total": 66,
+      "daily_average": 2.2,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-23",
-          "visitors": 9
-        },
         {
           "day": "2026-11-24",
           "visitors": 0
@@ -238,22 +230,26 @@
         {
           "day": "2026-12-22",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-23",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 31
-        },
-        {
-          "path": "/projects",
-          "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 11
+          "count": 28
         },
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
+          "count": 10
+        },
+        {
+          "path": "/projects",
+          "title": "Projects \u00b7 Emmanuel Tekle",
           "count": 10
         },
         {
@@ -264,28 +260,28 @@
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 7
+          "count": 6
         },
         {
           "path": "/projects/monitoring-homelab",
           "title": "Monitoring Homelab \u00b7 Emmanuel Tekle",
-          "count": 4
-        },
-        {
-          "path": "/projects/linux-security-hardening",
-          "title": "Linux Security Hardening \u00b7 Emmanuel Tekle",
-          "count": 2
+          "count": 3
         },
         {
           "path": "/posts/mini-payments-a-volume-for-postgres",
           "title": "Mini Payments: a volume for Postgres \u00b7 Emmanuel Tekle",
+          "count": 1
+        },
+        {
+          "path": "/projects/linux-security-hardening",
+          "title": "Linux Security Hardening \u00b7 Emmanuel Tekle",
           "count": 1
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 60
+          "count": 51
         },
         {
           "name": "United States",
@@ -320,12 +316,12 @@
       ],
       "browsers": [
         {
-          "name": "Firefox",
-          "count": 34
+          "name": "Safari",
+          "count": 29
         },
         {
-          "name": "Safari",
-          "count": 31
+          "name": "Firefox",
+          "count": 27
         },
         {
           "name": "Chrome",
@@ -335,11 +331,11 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 40
+          "count": 33
         },
         {
           "name": "iOS",
-          "count": 27
+          "count": 25
         },
         {
           "name": "Linux",
@@ -353,11 +349,11 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 40
+          "count": 33
         },
         {
           "name": "Phone",
-          "count": 27
+          "count": 25
         },
         {
           "name": "Large desktop",
@@ -370,8 +366,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-23",
-      "end": "2026-12-22",
+      "start": "2025-12-24",
+      "end": "2026-12-23",
       "total": 260,
       "daily_average": 0.7,
       "busiest": {
@@ -379,10 +375,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-23",
-          "visitors": 0
-        },
         {
           "day": "2025-12-24",
           "visitors": 0
@@ -1837,6 +1829,10 @@
         },
         {
           "day": "2026-12-22",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-23",
           "visitors": 0
         }
       ],
