@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-23T22:46:36Z",
+  "generated_at": "2026-12-24T05:46:31Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-17",
-      "end": "2026-12-23",
-      "total": 5,
-      "daily_average": 0.7,
+      "start": "2026-12-18",
+      "end": "2026-12-24",
+      "total": 4,
+      "daily_average": 0.6,
       "busiest": {
         "day": "2026-12-19",
         "visitors": 2
       },
       "days": [
-        {
-          "day": "2026-12-17",
-          "visitors": 1
-        },
         {
           "day": "2026-12-18",
           "visitors": 0
@@ -38,13 +34,17 @@
         {
           "day": "2026-12-23",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-24",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 5
+          "count": 4
         }
       ],
       "countries": [
@@ -55,17 +55,13 @@
         {
           "name": "United States",
           "count": 2
-        },
-        {
-          "name": "Italy",
-          "count": 1
         }
       ],
       "referrers": [],
       "browsers": [
         {
           "name": "Chrome",
-          "count": 3
+          "count": 2
         },
         {
           "name": "Safari",
@@ -78,10 +74,6 @@
           "count": 2
         },
         {
-          "name": "Linux",
-          "count": 1
-        },
-        {
           "name": "Windows",
           "count": 1
         },
@@ -92,12 +84,12 @@
       ],
       "sizes": [
         {
-          "name": "Desktop",
+          "name": "Phone",
           "count": 2
         },
         {
-          "name": "Phone",
-          "count": 2
+          "name": "Desktop",
+          "count": 1
         },
         {
           "name": "Tablet",
@@ -106,8 +98,8 @@
       ]
     },
     "30d": {
-      "start": "2026-11-24",
-      "end": "2026-12-23",
+      "start": "2026-11-25",
+      "end": "2026-12-24",
       "total": 66,
       "daily_average": 2.2,
       "busiest": {
@@ -115,10 +107,6 @@
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-24",
-          "visitors": 0
-        },
         {
           "day": "2026-11-25",
           "visitors": 6
@@ -233,6 +221,10 @@
         },
         {
           "day": "2026-12-23",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-24",
           "visitors": 0
         }
       ],
@@ -366,8 +358,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-24",
-      "end": "2026-12-23",
+      "start": "2025-12-25",
+      "end": "2026-12-24",
       "total": 260,
       "daily_average": 0.7,
       "busiest": {
@@ -375,10 +367,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-24",
-          "visitors": 0
-        },
         {
           "day": "2025-12-25",
           "visitors": 0
@@ -1833,6 +1821,10 @@
         },
         {
           "day": "2026-12-23",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-24",
           "visitors": 0
         }
       ],
