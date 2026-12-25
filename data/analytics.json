@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T22:41:54Z",
+  "generated_at": "2026-12-25T05:36:58Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-18",
-      "end": "2026-12-24",
+      "start": "2026-12-19",
+      "end": "2026-12-25",
       "total": 4,
       "daily_average": 0.6,
       "busiest": {
@@ -11,10 +11,6 @@
         "visitors": 2
       },
       "days": [
-        {
-          "day": "2026-12-18",
-          "visitors": 0
-        },
         {
           "day": "2026-12-19",
           "visitors": 2
@@ -37,6 +33,10 @@
         },
         {
           "day": "2026-12-24",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-25",
           "visitors": 0
         }
       ],
@@ -98,19 +98,15 @@
       ]
     },
     "30d": {
-      "start": "2026-11-25",
-      "end": "2026-12-24",
-      "total": 66,
-      "daily_average": 2.2,
+      "start": "2026-11-26",
+      "end": "2026-12-25",
+      "total": 60,
+      "daily_average": 2.0,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-25",
-          "visitors": 6
-        },
         {
           "day": "2026-11-26",
           "visitors": 4
@@ -226,13 +222,17 @@
         {
           "day": "2026-12-24",
           "visitors": 0
+        },
+        {
+          "day": "2026-12-25",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 28
+          "count": 27
         },
         {
           "path": "/analytics",
@@ -242,7 +242,7 @@
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 10
+          "count": 9
         },
         {
           "path": "/bookshelf",
@@ -252,28 +252,18 @@
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 6
+          "count": 5
         },
         {
           "path": "/projects/monitoring-homelab",
           "title": "Monitoring Homelab \u00b7 Emmanuel Tekle",
-          "count": 3
-        },
-        {
-          "path": "/posts/mini-payments-a-volume-for-postgres",
-          "title": "Mini Payments: a volume for Postgres \u00b7 Emmanuel Tekle",
-          "count": 1
-        },
-        {
-          "path": "/projects/linux-security-hardening",
-          "title": "Linux Security Hardening \u00b7 Emmanuel Tekle",
-          "count": 1
+          "count": 2
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 51
+          "count": 45
         },
         {
           "name": "United States",
@@ -313,7 +303,7 @@
         },
         {
           "name": "Firefox",
-          "count": 27
+          "count": 21
         },
         {
           "name": "Chrome",
@@ -323,7 +313,7 @@
       "systems": [
         {
           "name": "macOS",
-          "count": 33
+          "count": 27
         },
         {
           "name": "iOS",
@@ -341,7 +331,7 @@
       "sizes": [
         {
           "name": "Desktop",
-          "count": 33
+          "count": 27
         },
         {
           "name": "Phone",
@@ -358,8 +348,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-25",
-      "end": "2026-12-24",
+      "start": "2025-12-26",
+      "end": "2026-12-25",
       "total": 260,
       "daily_average": 0.7,
       "busiest": {
@@ -367,10 +357,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-25",
-          "visitors": 0
-        },
         {
           "day": "2025-12-26",
           "visitors": 0
@@ -1825,6 +1811,10 @@
         },
         {
           "day": "2026-12-24",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-25",
           "visitors": 0
         }
       ],
