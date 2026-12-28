@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-27T22:02:08Z",
+  "generated_at": "2026-12-28T05:51:25Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "total": 1,
-      "daily_average": 0.1,
-      "busiest": {
-        "day": "2026-12-21",
-        "visitors": 1
-      },
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "total": 0,
+      "daily_average": 0.0,
+      "busiest": null,
       "days": [
-        {
-          "day": "2026-12-21",
-          "visitors": 1
-        },
         {
           "day": "2026-12-22",
           "visitors": 0
@@ -38,44 +31,22 @@
         {
           "day": "2026-12-27",
           "visitors": 0
-        }
-      ],
-      "pages": [
+        },
         {
-          "path": "/",
-          "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 1
+          "day": "2026-12-28",
+          "visitors": 0
         }
       ],
-      "countries": [
-        {
-          "name": "Netherlands",
-          "count": 1
-        }
-      ],
+      "pages": [],
+      "countries": [],
       "referrers": [],
-      "browsers": [
-        {
-          "name": "Chrome",
-          "count": 1
-        }
-      ],
-      "systems": [
-        {
-          "name": "macOS",
-          "count": 1
-        }
-      ],
-      "sizes": [
-        {
-          "name": "Desktop",
-          "count": 1
-        }
-      ]
+      "browsers": [],
+      "systems": [],
+      "sizes": []
     },
     "30d": {
-      "start": "2026-11-28",
-      "end": "2026-12-27",
+      "start": "2026-11-29",
+      "end": "2026-12-28",
       "total": 55,
       "daily_average": 1.8,
       "busiest": {
@@ -83,10 +54,6 @@
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-28",
-          "visitors": 0
-        },
         {
           "day": "2026-11-29",
           "visitors": 12
@@ -201,6 +168,10 @@
         },
         {
           "day": "2026-12-27",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-28",
           "visitors": 0
         }
       ],
@@ -324,8 +295,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-28",
-      "end": "2026-12-27",
+      "start": "2025-12-29",
+      "end": "2026-12-28",
       "total": 260,
       "daily_average": 0.7,
       "busiest": {
@@ -333,10 +304,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-28",
-          "visitors": 0
-        },
         {
           "day": "2025-12-29",
           "visitors": 0
@@ -1791,6 +1758,10 @@
         },
         {
           "day": "2026-12-27",
+          "visitors": 0
+        },
+        {
+          "day": "2026-12-28",
           "visitors": 0
         }
       ],
