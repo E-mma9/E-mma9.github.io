@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T23:22:56Z",
+  "generated_at": "2026-12-30T05:54:05Z",
   "ranges": {
     "7d": {
-      "start": "2026-12-23",
-      "end": "2026-12-29",
+      "start": "2026-12-24",
+      "end": "2026-12-30",
       "total": 1,
       "daily_average": 0.1,
       "busiest": {
@@ -11,10 +11,6 @@
         "visitors": 1
       },
       "days": [
-        {
-          "day": "2026-12-23",
-          "visitors": 0
-        },
         {
           "day": "2026-12-24",
           "visitors": 0
@@ -38,6 +34,10 @@
         {
           "day": "2026-12-29",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-30",
+          "visitors": 0
         }
       ],
       "pages": [
@@ -74,19 +74,15 @@
       ]
     },
     "30d": {
-      "start": "2026-11-30",
-      "end": "2026-12-29",
-      "total": 44,
-      "daily_average": 1.5,
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "total": 39,
+      "daily_average": 1.3,
       "busiest": {
         "day": "2026-12-07",
         "visitors": 12
       },
       "days": [
-        {
-          "day": "2026-11-30",
-          "visitors": 5
-        },
         {
           "day": "2026-12-01",
           "visitors": 1
@@ -202,18 +198,22 @@
         {
           "day": "2026-12-29",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-30",
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "path": "/",
           "title": "Emmanuel Tekle \u2014 DevOps & Platform Engineer",
-          "count": 21
+          "count": 20
         },
         {
           "path": "/analytics",
           "title": "Analytics \u00b7 Emmanuel Tekle",
-          "count": 8
+          "count": 7
         },
         {
           "path": "/bookshelf",
@@ -223,23 +223,18 @@
         {
           "path": "/projects",
           "title": "Projects \u00b7 Emmanuel Tekle",
-          "count": 5
+          "count": 4
         },
         {
           "path": "/posts",
           "title": "Blog \u00b7 Emmanuel Tekle",
-          "count": 2
-        },
-        {
-          "path": "/projects/monitoring-homelab",
-          "title": "Monitoring Homelab \u00b7 Emmanuel Tekle",
           "count": 1
         }
       ],
       "countries": [
         {
           "name": "Netherlands",
-          "count": 30
+          "count": 25
         },
         {
           "name": "United States",
@@ -278,11 +273,11 @@
           "count": 21
         },
         {
-          "name": "Firefox",
-          "count": 14
+          "name": "Chrome",
+          "count": 9
         },
         {
-          "name": "Chrome",
+          "name": "Firefox",
           "count": 9
         }
       ],
@@ -293,7 +288,7 @@
         },
         {
           "name": "macOS",
-          "count": 16
+          "count": 11
         },
         {
           "name": "Linux",
@@ -311,7 +306,7 @@
         },
         {
           "name": "Desktop",
-          "count": 19
+          "count": 14
         },
         {
           "name": "Tablet",
@@ -320,8 +315,8 @@
       ]
     },
     "12m": {
-      "start": "2025-12-30",
-      "end": "2026-12-29",
+      "start": "2025-12-31",
+      "end": "2026-12-30",
       "total": 261,
       "daily_average": 0.7,
       "busiest": {
@@ -329,10 +324,6 @@
         "visitors": 14
       },
       "days": [
-        {
-          "day": "2025-12-30",
-          "visitors": 0
-        },
         {
           "day": "2025-12-31",
           "visitors": 0
@@ -1788,6 +1779,10 @@
         {
           "day": "2026-12-29",
           "visitors": 1
+        },
+        {
+          "day": "2026-12-30",
+          "visitors": 0
         }
       ],
       "pages": [
